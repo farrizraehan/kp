@@ -1,4 +1,4 @@
-import type { SupabaseClient } from "@supabase/supabase-js";
+﻿import type { SupabaseClient } from "@supabase/supabase-js";
 
 export type KunciSitus =
   | "nama_madrasah"
@@ -22,7 +22,7 @@ export const SITUS_BAWAAN: Situs = {
   telepon: "",
   email: "",
   akreditasi: "B",
-  nomor_sk: "BAN-SM No. 1346/BAN-SM/SK/2021",
+  nomor_sk: "BAN-SM No. 1347/BAN-SM/SK/2021",
   judul_hero: "Satu portal untuk siswa, guru, dan alumni.",
   deskripsi_hero:
     "Portal resmi Madrasah Aliyah Al-Riyadhul Janah untuk mengelola akademik, membimbing karier siswa, dan menjaga hubungan dengan alumni.",
